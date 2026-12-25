@@ -1,0 +1,44 @@
+IO_LOC  "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC  "vga_hs" 29;
+IO_PORT "vga_hs" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_vs" 30;
+IO_PORT "vga_vs" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_r[3]" 33;
+IO_PORT "vga_r[3]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_r[2]" 34;
+IO_PORT "vga_r[2]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_r[1]" 35;
+IO_PORT "vga_r[1]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_r[0]" 40;
+IO_PORT "vga_r[0]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_g[3]" 41;
+IO_PORT "vga_g[3]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_g[2]" 42;
+IO_PORT "vga_g[2]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_g[1]" 51;
+IO_PORT "vga_g[1]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_g[0]" 53;
+IO_PORT "vga_g[0]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_b[3]" 54;
+IO_PORT "vga_b[3]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_b[2]" 55;
+IO_PORT "vga_b[2]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_b[1]" 56;
+IO_PORT "vga_b[1]" DRIVE=8 IO_TYPE=LVCMOS33;
+
+IO_LOC  "vga_b[0]" 57;
+IO_PORT "vga_b[0]" DRIVE=8 IO_TYPE=LVCMOS33;

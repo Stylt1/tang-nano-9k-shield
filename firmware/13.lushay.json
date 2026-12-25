@@ -1,0 +1,7 @@
+{
+  "name": "13",
+  "board": "tangnano9k",
+  "top": "top",
+  "includedFiles": ["top.v", "pll.v", "text_ram.v", "font_rom.v"],
+  "constraintsFile": "constraints.cst"
+}
