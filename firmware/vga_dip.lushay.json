@@ -1,0 +1,7 @@
+{
+  "name": "vga_dip",
+  "board": "tangnano9k",
+  "top": "top",
+  "includedFiles": ["top.v", "spi.v", "pll.v", "text_ram.v", "font_rom.v"],
+  "constraintsFile": "constraints.cst"
+}
